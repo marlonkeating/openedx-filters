@@ -1,0 +1,19 @@
+requirements/constraints.txt
+  s_baa8421a259da4::t_a2de1682d6ab2f 13-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "7dbb4d775a61c31629366370c2c1c44f0764305c",
+  "prompts": {},
+  "sessions": {
+    "s_baa8421a259da4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "de8aaf15-fd13-44df-bcbb-32333d31a31d",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Marlon Keating <mkeating@2u.com>"
+    }
+  }
+}
