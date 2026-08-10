@@ -1,0 +1,29 @@
+openedx_filters/learning/filters.py
+  s_1f7867e4073b68::t_e0b525f7b55f47 1689-1690
+  s_1f7867e4073b68::t_94bce53ed76b89 1693,1695-1697
+  s_0b7482aca6e006::t_cf4275a36570a5 1644
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "95cd54efe92a2f0a21b6b4f4bc043bae14a19f90",
+  "prompts": {},
+  "sessions": {
+    "s_0b7482aca6e006": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "56175b90-78a7-42fc-aa40-3cce0ccf168c",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Marlon Keating <mkeating@2u.com>"
+    },
+    "s_1f7867e4073b68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e4613562-8f81-428f-84d8-8ad15052dff4",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Marlon Keating <mkeating@2u.com>"
+    }
+  }
+}
